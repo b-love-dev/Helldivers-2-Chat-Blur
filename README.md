@@ -1,6 +1,6 @@
 # Helldivers-2-Chat-Blur
 A small Windows overlay that blurs the text chat in Helldivers 2. It's an unofficial fan project, not affiliated with Arrowhead or Sony.
-Project blurs the chat window to prevent mallicious communication.
+Project blurs the chat window to prevent malicious communication.
 
 ## Requirements
 
